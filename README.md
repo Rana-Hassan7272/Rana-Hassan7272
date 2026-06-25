@@ -163,10 +163,9 @@ Includes 60 DSA + OOP problems and 40 SQL problems.
 ## Certifications
 
 - Deep Learning Specialization — Andrew Ng, DeepLearning.AI
-- MLOps Specialization — DeepLearning.AI
+- MLOps Specialization — Duke University
 - Generative AI with LLMs — DeepLearning.AI + AWS
-- AWS Machine Learning Specialty Preparation
-- Google Cloud Professional Data Engineer
+- AWS Cloud Solution Architect — AWS
 
 ---
 
